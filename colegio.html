@@ -1,0 +1,689 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I.E. Amor y Sabiduría</title>
+
+<style>
+    /* 📱 HEADER RESPONSIVE */
+@media (max-width: 768px){
+
+    .header{
+        flex-direction: column;
+        align-items: flex-start;
+        gap:10px;
+    }
+
+    nav{
+        width:100%;
+        display:flex;
+        flex-wrap:wrap;
+        gap:8px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:14px;
+    }
+
+    .logo-area{
+        flex-direction: column;
+        align-items:flex-start;
+    }
+}
+@media (max-width: 768px){
+
+    .hero{
+        padding:40px 15px;
+    }
+
+    .hero h1{
+        font-size:22px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+}
+@media (max-width: 768px){
+
+    .card{
+        padding:18px;
+        margin:15px 0;
+    }
+
+    .card h3{
+        font-size:18px;
+    }
+
+    p, li{
+        font-size:14px;
+    }
+}
+@media (max-width: 768px){
+
+    table{
+        font-size:12px;
+    }
+
+    th, td{
+        padding:8px;
+    }
+}
+@media (max-width: 768px){
+
+    button{
+        padding:6px 10px;
+        font-size:12px;
+    }
+
+    .admin-panel{
+        width:90%;
+        right:5%;
+    }
+}
+img{
+    max-width:100%;
+    height:auto;
+}
+:root {
+    --primary:#ff4a6e;
+    --secondary:#4a90e2;
+    --bg:#f4f6f9;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    background:var(--bg);
+}
+
+/* HEADER */
+header{
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-area img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid var(--primary);
+}
+
+nav a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+button{
+    background:var(--primary);
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* HERO */
+<!-- MISIÓN -->
+<div class="card" id="mision">
+<h3>Misión</h3>
+<p>
+Brindar una educación inclusiva, integral y de calidad a estudiantes con discapacidad cognitiva,
+TDAH y síndrome de Down, promoviendo su desarrollo académico, social y emocional mediante estrategias pedagógicas adaptadas.
+</p>
+</div>
+
+<!-- VISIÓN -->
+<div class="card" id="vision">
+<h3>Visión</h3>
+<p>
+Ser una institución líder en educación inclusiva en Colombia, reconocida por su compromiso con la diversidad,
+la equidad y la formación de estudiantes autónomos capaces de integrarse a la sociedad.
+</p>
+</div>
+
+<!-- OBJETIVOS -->
+<div class="card" id="objetivos">
+<h3>Objetivos Institucionales</h3>
+
+<ul>
+<li>Garantizar inclusión educativa real y efectiva</li>
+<li>Desarrollar habilidades cognitivas y sociales</li>
+<li>Fomentar la autonomía e independencia</li>
+<li>Fortalecer procesos emocionales y conductuales</li>
+<li>Vincular a la familia en el proceso educativo</li>
+</ul>
+
+</div>
+
+<!-- PEI -->
+<div class="card" id="pei">
+<h3>Proyecto Educativo Institucional (PEI)</h3>
+
+<p>
+El PEI de la institución se fundamenta en un modelo pedagógico inclusivo, centrado en el estudiante,
+que reconoce la diversidad como una oportunidad de aprendizaje.
+</p>
+
+<ul>
+<li><b>Enfoque:</b> Educación inclusiva y personalizada</li>
+<li><b>Modelo:</b> Constructivista y funcional</li>
+<li><b>Estrategias:</b> Aprendizaje significativo, adaptación curricular</li>
+<li><b>Apoyo:</b> Intervención terapéutica y acompañamiento familiar</li>
+</ul>
+
+</div>
+
+<!-- PENSUM -->
+<div class="card" id="pensum">
+<h3>Pensum Académico</h3>
+
+<div class="table-container">
+<table>
+<tr>
+<th>Área</th>
+<th>Enfoque</th>
+</tr>
+
+<tr>
+<td>Lenguaje</td>
+<td>Comunicación funcional y comprensión</td>
+</tr>
+
+<tr>
+<td>Matemáticas</td>
+<td>Resolución de problemas cotidianos</td>
+</tr>
+
+<tr>
+<td>Social</td>
+<td>Normas, convivencia y habilidades sociales</td>
+</tr>
+
+<tr>
+<td>Psicomotricidad</td>
+<td>Coordinación y desarrollo físico</td>
+</tr>
+
+<tr>
+<td>Arte y Expresión</td>
+<td>Creatividad, música y emociones</td>
+</tr>
+
+<tr>
+<td>Vida Diaria</td>
+<td>Autonomía e independencia</td>
+</tr>
+
+<tr>
+<td>Terapias</td>
+<td>Apoyo cognitivo, conductual y emocional</td>
+</tr>
+
+</table>
+</div>
+
+</div>
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(to right,#ffd6de,#d6e8ff);
+}
+
+.hero h1{
+    margin-bottom:10px;
+}
+
+/* CONTENEDOR */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* TARJETAS */
+.card{
+    background:white;
+    padding:25px;
+    margin:25px 0;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.section-title{
+    color:var(--secondary);
+    margin-top:30px;
+}
+
+/* TABLAS */
+.table-container{
+    overflow-x:auto;
+    margin-top:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:var(--secondary);
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+tr:hover{
+    background:#f1f7ff;
+}
+
+/* LISTAS */
+ul li{
+    margin:8px 0;
+}
+
+/* ADMIN */
+.admin-panel{
+    position:fixed;
+    top:10px;
+    right:10px;
+    background:#333;
+    color:white;
+    padding:15px;
+    border-radius:8px;
+    display:none;
+}
+
+/* FOOTER */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header">
+
+<div class="logo-area">
+<img id="logoPreview" src="https://via.placeholder.com/80">
+<input type="file" id="logoInput" hidden>
+<button onclick="subirLogo()">Logo</button>
+
+<div>
+<h2>I.E. Amor y Sabiduría</h2>
+<p>Educación Inclusiva Especializada</p>
+</div>
+</div>
+
+<nav>
+<a href="#mision">Misión</a>
+<a href="#vision">Visión</a>
+<a href="#objetivos">Objetivos</a>
+<a href="#pei">PEI</a>
+<a href="#pensum">Pensum</a>
+<a href="#horarios">Horarios</a>
+<a href="#niveles">Niveles</a>
+</nav>
+
+<div>
+<button onclick="login()">Admin</button>
+<button onclick="logout()" id="logoutBtn" style="display:none;">Salir</button>
+</div>
+
+</div>
+</header>
+
+<div class="admin-panel" id="adminPanel">
+Administrador activo
+</div>
+
+<section class="hero">
+<h1>Educación Inclusiva de Calidad</h1>
+<p>Enfoque en TDAH, Síndrome de Down y discapacidad cognitiva</p>
+</section>
+
+<div class="container">
+
+<!-- QUIÉNES SOMOS -->
+<div class="card" id="quienes">
+<h3>¿Quiénes Somos?</h3>
+<p>
+La Institución Educativa Amor y Sabiduría es un establecimiento de carácter inclusivo comprometido con la formación integral de niños, niñas y jóvenes con necesidades educativas especiales, particularmente en áreas como el Trastorno por Déficit de Atención e Hiperactividad (TDAH), síndrome de Down y otras discapacidades cognitivas.
+</p>
+
+<p>
+Nuestra institución se enfoca en brindar un ambiente seguro, respetuoso y adaptado, donde cada estudiante pueda desarrollar sus habilidades a su propio ritmo, fortaleciendo su autonomía, autoestima y capacidad de integración social.
+</p>
+
+<p>
+Contamos con un equipo interdisciplinario de docentes y profesionales capacitados que trabajan de manera articulada para ofrecer una educación de calidad, centrada en el estudiante y su contexto familiar.
+</p>
+</div>
+
+<!-- MISIÓN -->
+<div class="card" id="mision">
+<h3>Misión</h3>
+<p>
+Brindar una educación inclusiva, integral y de calidad, orientada al desarrollo de competencias cognitivas, sociales y emocionales en estudiantes con necesidades educativas especiales, mediante estrategias pedagógicas adaptadas, acompañamiento terapéutico y participación activa de la familia.
+</p>
+</div>
+
+<!-- VISIÓN -->
+<div class="card" id="vision">
+<h3>Visión</h3>
+<p>
+Para el año 2030, la Institución Educativa Amor y Sabiduría será reconocida a nivel regional como líder en educación inclusiva, destacándose por su modelo pedagógico innovador, su compromiso con la diversidad y su impacto en la formación de estudiantes autónomos, funcionales e integrados a la sociedad.
+</p>
+</div>
+
+<!-- OBJETIVOS -->
+<div class="card" id="objetivos">
+<h3>Objetivos Institucionales</h3>
+
+<ul>
+<li>Garantizar una educación inclusiva basada en el respeto por la diversidad.</li>
+<li>Desarrollar habilidades cognitivas, comunicativas y sociales en los estudiantes.</li>
+<li>Fomentar la autonomía personal y la independencia funcional.</li>
+<li>Implementar estrategias pedagógicas adaptadas a cada necesidad.</li>
+<li>Fortalecer el acompañamiento familiar en el proceso educativo.</li>
+<li>Promover el bienestar emocional y conductual.</li>
+</ul>
+
+</div>
+
+<!-- PRINCIPIOS -->
+<div class="card">
+<h3>Principios Institucionales</h3>
+
+<ul>
+<li><b>Inclusión:</b> Todos los estudiantes tienen derecho a aprender.</li>
+<li><b>Respeto:</b> Valoramos la diversidad y las diferencias individuales.</li>
+<li><b>Equidad:</b> Brindamos oportunidades según las necesidades.</li>
+<li><b>Compromiso:</b> Trabajamos por el desarrollo integral del estudiante.</li>
+<li><b>Empatía:</b> Comprendemos las realidades individuales.</li>
+</ul>
+
+</div>
+
+<!-- PEI -->
+<div class="card" id="pei">
+<h3>Proyecto Educativo Institucional (PEI)</h3>
+
+<p>
+El PEI de la institución se fundamenta en un enfoque pedagógico inclusivo, flexible y centrado en el estudiante. Reconoce que cada persona aprende de manera diferente y, por ello, adapta sus estrategias metodológicas para garantizar procesos significativos de aprendizaje.
+</p>
+
+<p>
+Se implementa un modelo constructivista que promueve el aprendizaje a partir de la experiencia, el contexto y la interacción social, fortaleciendo competencias para la vida.
+</p>
+
+<ul>
+<li><b>Modelo pedagógico:</b> Constructivista y funcional</li>
+<li><b>Enfoque:</b> Inclusivo y personalizado</li>
+<li><b>Estrategias:</b> Adaptación curricular, aprendizaje significativo</li>
+<li><b>Apoyo:</b> Terapias, orientación escolar y acompañamiento familiar</li>
+</ul>
+
+</div>
+<!-- CURRÍCULUM / PENSUM -->
+<div class="card" id="pensum">
+<h3>Currículum Académico Inclusivo</h3>
+
+<p>
+Nuestro currículo está diseñado bajo un enfoque flexible e inclusivo, adaptado a estudiantes con 
+Trastorno por Déficit de Atención e Hiperactividad (TDAH) y Síndrome de Down, promoviendo el aprendizaje significativo,
+la autonomía y el desarrollo integral.
+</p>
+
+<h4>🧠 Áreas de Formación</h4>
+<ul>
+<li><b>Lenguaje y Comunicación:</b> Desarrollo de lectura, escritura, expresión oral y comprensión.</li>
+<li><b>Matemáticas Funcionales:</b> Resolución de problemas cotidianos, lógica básica y habilidades numéricas.</li>
+<li><b>Ciencias Naturales:</b> Exploración del entorno, cuerpo humano y cuidado del medio ambiente.</li>
+<li><b>Ciencias Sociales:</b> Convivencia, cultura, valores y comunidad.</li>
+<li><b>Educación Artística:</b> Música, pintura, danza y expresión creativa.</li>
+<li><b>Educación Física:</b> Motricidad, coordinación y salud corporal.</li>
+<li><b>Habilidades para la Vida:</b> Autonomía, autocuidado, toma de decisiones.</li>
+</ul>
+
+<h4>🎯 Estrategias Pedagógicas</h4>
+<ul>
+<li>Aprendizaje basado en juegos</li>
+<li>Uso de material visual y didáctico</li>
+<li>Rutinas estructuradas</li>
+<li>Refuerzo positivo constante</li>
+<li>Adaptaciones curriculares individuales</li>
+</ul>
+
+<h4>💙 Enfoque en TDAH</h4>
+<p>
+Se implementan estrategias como pausas activas, actividades dinámicas, instrucciones claras y cortas,
+y refuerzo conductual para mejorar la atención y la autorregulación.
+</p>
+
+<h4>💛 Enfoque en Síndrome de Down</h4>
+<p>
+Se prioriza el aprendizaje visual, la repetición guiada, el desarrollo del lenguaje y la autonomía,
+respetando el ritmo individual de cada estudiante.
+</p>
+
+</div>
+<!-- PENSUM -->
+<div class="card" id="pensum">
+<h3>Pensum Académico</h3>
+
+<p>
+El plan de estudios está diseñado de manera flexible, priorizando el desarrollo de habilidades funcionales, cognitivas y sociales necesarias para la vida diaria.
+</p>
+
+<div class="table-container">
+<table>
+<tr>
+<th>Área</th>
+<th>Descripción</th>
+</tr>
+
+<tr>
+<td>Lenguaje</td>
+<td>Comunicación funcional, comprensión y expresión oral</td>
+</tr>
+
+<tr>
+<td>Matemáticas</td>
+<td>Resolución de problemas cotidianos y pensamiento lógico</td>
+</tr>
+
+<tr>
+<td>Social</td>
+<td>Convivencia, normas y habilidades sociales</td>
+</tr>
+
+<tr>
+<td>Psicomotricidad</td>
+<td>Desarrollo físico, coordinación y motricidad</td>
+</tr>
+
+<tr>
+<td>Arte</td>
+<td>Expresión emocional y creatividad</td>
+</tr>
+
+<tr>
+<td>Vida Diaria</td>
+<td>Autonomía, autocuidado e independencia</td>
+</tr>
+
+<tr>
+<td>Terapias</td>
+<td>Apoyo cognitivo, conductual y emocional</td>
+</tr>
+
+</table>
+</div>
+
+</div>
+
+<!-- EQUIPO -->
+<div class="card">
+<h3>Equipo de Trabajo</h3>
+
+<p>
+La institución cuenta con un equipo interdisciplinario comprometido con el desarrollo integral de los estudiantes:
+</p>
+
+<ul>
+<li>Docentes especializados en educación inclusiva</li>
+<li>Psicólogo educativo</li>
+<li>Terapeuta ocupacional</li>
+<li>Orientador escolar</li>
+<li>Apoyo pedagógico individual</li>
+</ul>
+
+</div>
+
+<!-- CONVIVENCIA -->
+<div class="card">
+<h3>Convivencia Escolar</h3>
+
+<p>
+Se promueve un ambiente basado en el respeto, la tolerancia y la inclusión, donde los estudiantes aprenden a relacionarse de manera positiva, resolver conflictos y desarrollar habilidades sociales que les permitan integrarse a la comunidad.
+</p>
+
+</div>
+
+</div>
+<!-- HORARIOS -->
+<div class="card" id="horarios">
+<h3>Horarios Institucionales</h3>
+
+<p>
+Organización basada en bloques pedagógicos adaptados a las necesidades de los estudiantes.
+</p>
+
+<h4 class="section-title">🌅 Jornada Mañana</h4>
+
+<div class="table-container">
+<table>
+<tr><th>Hora</th><th>Bloque</th><th>Actividad</th></tr>
+<tr><td>7:00</td><td>Ingreso</td><td>Adaptación emocional</td></tr>
+<tr><td>7:30</td><td>Cognitivo</td><td>Lenguaje funcional</td></tr>
+<tr><td>8:30</td><td>Lógico</td><td>Matemáticas prácticas</td></tr>
+<tr><td>9:30</td><td>Pausa</td><td>Recreo guiado</td></tr>
+<tr><td>10:00</td><td>Social</td><td>Habilidades sociales</td></tr>
+<tr><td>11:00</td><td>Creativo</td><td>Arte y música</td></tr>
+<tr><td>12:00</td><td>Cierre</td><td>Retroalimentación</td></tr>
+</table>
+</div>
+
+<h4 class="section-title">🌇 Jornada Tarde</h4>
+
+<div class="table-container">
+<table>
+<tr><th>Hora</th><th>Bloque</th><th>Actividad</th></tr>
+<tr><td>1:00</td><td>Ingreso</td><td>Adaptación</td></tr>
+<tr><td>1:30</td><td>Autonomía</td><td>Vida diaria</td></tr>
+<tr><td>2:30</td><td>Motricidad</td><td>Psicomotricidad</td></tr>
+<tr><td>3:30</td><td>Pausa</td><td>Regulación sensorial</td></tr>
+<tr><td>4:00</td><td>Terapia</td><td>Apoyo individual</td></tr>
+<tr><td>5:00</td><td>Cierre</td><td>Salida</td></tr>
+</table>
+</div>
+
+</div>
+
+<!-- NIVELES -->
+<div class="card" id="niveles">
+<h3>Niveles Educativos</h3>
+
+<ul>
+<li><b>Inicial:</b> Estimulación temprana</li>
+<li><b>Básica:</b> Desarrollo académico adaptado</li>
+<li><b>Formación para la vida:</b> Autonomía e independencia</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Institución Amor y Sabiduría</p>
+</footer>
+
+<script>
+let isAdmin = false;
+
+function login(){
+    const çs = prompt("Contraseña:");
+    if(pass==="1234"){
+        isAdmin=true;
+        document.getElementById("adminPanel").style.display="block";
+        document.getElementById("logoutBtn").style.display="inline";
+    }
+}
+
+function logout(){
+    isAdmin=false;
+    document.getElementById("adminPanel").style.display="none";
+    document.getElementById("logoutBtn").style.display="none";
+}
+
+function subirLogo(){
+    if(!isAdmin){
+        alert("Solo admin");
+        return;
+    }
+    document.getElementById("logoInput").click();
+}
+
+const logoInput=document.getElementById("logoInput");
+const logoPreview=document.getElementById("logoPreview");
+
+const savedLogo=localStorage.getItem("logo");
+if(savedLogo) logoPreview.src=savedLogo;
+
+logoInput.addEventListener("change",function(){
+    const reader=new FileReader();
+    reader.onload=()=>{
+        logoPreview.src=reader.result;
+        localStorage.setItem("logo",reader.result);
+    }
+    reader.readAsDataURL(this.files[0]);
+});
+</script>
+
+</body>
+</html>
